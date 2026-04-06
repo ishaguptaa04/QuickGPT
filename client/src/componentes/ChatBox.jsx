@@ -229,7 +229,7 @@ const ChatBox = () => {
         <button 
           type="submit"
           disabled={loading}
-          onClick={onSubmit}
+          // onClick={onSubmit}
         >
           <img
             src={loading ? assets.stop_icon : assets.send_icon}
